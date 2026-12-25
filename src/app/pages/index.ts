@@ -1,0 +1,14 @@
+import type { Page } from "../main";
+import { portfolio } from "./money";
+import { lists } from "./lists";
+import { calendar, compare, filings, markets, screener } from "./find";
+import { explore } from "./explore";
+import { home } from "./home";
+import { play } from "./play";
+import { company } from "./company";
+import { replay } from "./replay";
+import { notes } from "./notes";
+import { history } from "./history";
+import { learn, settings } from "./more";
+import { system } from "./system";
+export const PAGES: Record<string, Page> = { "": home, replay, notes, history, portfolio, lists, explore, play, markets, screener, calendar, filings, compare, c: company, learn, settings, system };

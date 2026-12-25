@@ -1,0 +1,82 @@
+{
+  "NVDA": {
+    "folder": "000104581026000101", "file": "nvda-20261025.htm", "filed": "2026-12-09", "written": "2026-12-24",
+    "lead": "Data centers for AI brought in the growth, and the first Rubin systems shipped.",
+    "points": [
+      { "say": "Blackwell chips drove sales, and production shipments of Rubin, the generation after it, started this quarter.", "quote": "Demand for Blackwell drove our growth, and, in our third quarter of fiscal year 2027, we commenced production shipments to customers of our next-generation Rubin systems." },
+      { "say": "Running the company cost 57% more than a year before, because of computing and pay.", "quote": "Operating expenses were up 57% from a year ago and up 9% sequentially." },
+      { "say": "It has promised suppliers $390 billion so that it can meet future orders.", "quote": "We have significantly increased our supply and capacity commitments to $390 billion" },
+      { "say": "It agreed to buy Hugging Face, a site where people share AI models, for about $11.9 billion.", "quote": "The agreement provides for a cash purchase price of approximately $11.9 billion" }
+    ]
+  },
+  "AAPL": {
+    "folder": "000032019326000026", "file": "aapl-20260926.htm", "filed": "2026-11-03", "written": "2026-12-24",
+    "lead": "People bought more Pro iPhones, and Apple spent more on AI.",
+    "points": [
+      { "say": "iPhone sales grew because of the Pro models. Sales of laptops grew too.", "quote": "iPhone net sales increased during 2026 compared to 2025 due to higher net sales of Pro models." },
+      { "say": "Services grew because of advertising and cloud services.", "quote": "Services net sales increased during 2026 compared to 2025 primarily due to higher net sales from advertising and cloud services." },
+      { "say": "It kept more of each product sold, partly because it got tariffs back. Memory cost more.", "quote": "primarily due to product mix and tariff refunds, partially offset by higher costs, including memory." },
+      { "say": "Research cost more, and AI is one of the reasons.", "quote": "primarily due to higher infrastructure-related costs, including investments in artificial intelligence, and headcount-related expenses." }
+    ]
+  },
+  "AMZN": {
+    "folder": "000101872426000040", "file": "amzn-20260930.htm", "filed": "2026-10-30", "written": "2026-12-24",
+    "lead": "The cloud business grew 39%, and building for it took more cash than the company brought in.",
+    "points": [
+      { "say": "AWS, the cloud business, grew much faster than the stores.", "quote": "AWS sales increased 39% in Q3 2026" },
+      { "say": "Sales in North America grew 6%.", "quote": "North America sales increased 6% in Q3 2026" },
+      { "say": "Spending on buildings and equipment more than doubled in a year.", "quote": "Cash capital expenditures were $34.2 billion and $75.9 billion during Q3 2025 and Q3 2026" },
+      { "say": "A year before, its stake in Anthropic had added a large gain. This quarter that line was a small loss.", "quote": "Other income (expense), net was $10.2 billion and $(703) million during Q3 2025 and Q3 2026" }
+    ]
+  },
+  "COST": {
+    "folder": "000090983226000185", "file": "cost-20261122.htm", "filed": "2026-12-16", "written": "2026-12-24",
+    "lead": "Members came more often and spent more each time, and gasoline prices added to that.",
+    "points": [
+      { "say": "In stores that were open a year before, people spent about 6% more per visit and came about 5% more often.", "quote": "Comparable sales were positively impacted by increases of approximately 6% in average ticket and 5% in shopping frequency." },
+      { "say": "Gasoline cost 31% more per gallon, and that alone added $2,262 million to sales.", "quote": "Higher gasoline prices positively impacted net sales by $2,262, or 343 basis points, with a 31% increase in the average price per gallon." },
+      { "say": "It got $305 million of tariffs back and used part of it to lower prices.", "quote": "A portion of these refunds was invested in reducing prices for members." },
+      { "say": "In the U.S. and Canada, 92.4% of members renew.", "quote": "At the end of the quarter our renewal rates were 92.4% in the U.S. and Canada and 90.0% worldwide." }
+    ]
+  },
+  "NFLX": {
+    "folder": "000106528026000291", "file": "nflx-20260930.htm", "filed": "2026-10-21", "written": "2026-12-24",
+    "lead": "More members, higher prices and more advertising, compared with a quarter that had a large tax bill in Brazil.",
+    "points": [
+      { "say": "Subscriptions brought in $1,057 million more than a year before, and advertising $256 million more.", "quote": "growth in subscription revenue of $1,057 million, which reflects increases in memberships and pricing, and an increase of $256 million in advertising revenue." },
+      { "say": "Part of the jump in profit comes from a tax charge in Brazil that made the year before look worse.", "quote": "the prior year period includes a $619 million expense related to non-income tax assessments in Brazil." },
+      { "say": "It hired more people to sell ads.", "quote": "a $42 million increase in personnel-related costs, primarily due to the growth in advertising sales headcount." },
+      { "say": "It spent $2,940 million more on buying back its own shares than a year before.", "quote": "primarily due to a $2,940 million increase in repurchases of common stock" }
+    ]
+  },
+  "NKE": {
+    "folder": "000032018726000193", "file": "nke-20260831.htm", "filed": "2026-10-02", "written": "2026-12-24",
+    "lead": "Sales grew in North America and fell by a quarter in China.",
+    "points": [
+      { "say": "Leaving out currency changes, sales in Greater China fell 26%.", "quote": "Greater China revenues decreased 26% on a currency-neutral basis." },
+      { "say": "In North America they grew 2%. Other shops bought more from Nike, and its own shops sold less.", "quote": "North America revenues increased 2% on a currency-neutral basis. Wholesale revenues increased 9%. NIKE Direct revenues decreased 6%" },
+      { "say": "It sold fewer shoes, and at lower prices.", "quote": "Unit sales of footwear decreased 5%, while lower average selling price (\"ASP\") per pair reduced footwear revenues by approximately 1 percentage point." },
+      { "say": "It expects a plan to cut jobs and costs to take about $1.0 billion in charges.", "quote": "We expect the program to result in pre-tax charges of approximately $1.0 billion" }
+    ]
+  },
+  "DIS": {
+    "folder": "000174448926000066", "file": "dis-20261003.htm", "filed": "2026-11-17", "written": "2026-12-24",
+    "lead": "Every part of Disney earned more over the year. Net income still fell, because the year before had a large tax benefit.",
+    "points": [
+      { "say": "It kept $9.9 billion, after $12.4 billion the year before.", "quote": "net income attributable to Disney decreased $2.5 billion to income of $9.9 billion compared to $12.4 billion in the prior year" },
+      { "say": "Parks, hotels and cruises earned the most. Two new ships started sailing.", "quote": "The increase in passenger cruise days reflected the launches of the Disney Destiny in November 2025 and the Disney Adventure in March 2026." },
+      { "say": "Higher prices and more subscribers lifted streaming and TV fees, and joining with Fubo added to them.", "quote": "increases of 5% from the Fubo Transaction, 4% from higher effective rates, 2% from more subscribers and 2% from the additional week of operations." },
+      { "say": "Tickets to the parks cost more, and slightly more people came.", "quote": "increases of 5% from higher average per capita ticket revenue, 2% from the additional week of operations and 1% from increased attendance." }
+    ]
+  },
+  "FIG": {
+    "folder": "000162828026070272", "file": "fig-20260930.htm", "filed": "2026-11-04", "written": "2026-12-24",
+    "lead": "Large customers brought in the growth. The loss is far smaller because the shares staff got when Figma went public were counted a year ago.",
+    "points": [
+      { "say": "Sales grew 43%, or $117.2 million.", "quote": "Revenue increased by $117.2 million, or 43%, for the three months ended September 30, 2026" },
+      { "say": "Customers who pay more than $100,000 a year grew by 36%.", "quote": "Paid Customers with more than $100,000 in ARR increased by 28% and 36%, respectively" },
+      { "say": "Research costs fell 70% because of those shares.", "quote": "reflecting a $513.5 million decrease in stock-based compensation expense and related employer payroll taxes" },
+      { "say": "It owns a Bitcoin fund, and its value went up this quarter.", "quote": "primarily driven by our investment in a Bitcoin exchange traded fund." }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "outcrop",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "fetch": "node scripts/fetch-sec.mjs",
+    "build-data": "node scripts/build-all.mjs",
+    "fetch-dates": "node scripts/fetch-report-dates.mjs",
+    "build-replay": "node scripts/build-replay.mjs",
+    "fix-profit": "node scripts/fix-profit.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/hanken-grotesk": "^5.3.1",
+    "sharp": "^0.35.6",
+    "simple-icons": "^16.41.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "@fontsource-variable/saira": "^5.3.1"
+  }
+}
